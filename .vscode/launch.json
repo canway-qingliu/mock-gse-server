@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Server",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}/cmd/gse-server",
+      "cwd": "${workspaceFolder}",
+      "args": ["-config", "config.example.yaml", "-log-level", "debug"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

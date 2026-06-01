@@ -1,0 +1,4 @@
+tmp/
+*.sock
+*.exe
+.DS_Store

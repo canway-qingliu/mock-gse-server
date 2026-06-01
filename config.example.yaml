@@ -1,0 +1,25 @@
+server:
+  transport: unix
+  address: /Users/liuqing-super-mac/Project/code/cwoa/gse-server/tmp/ipc.state.report
+  socket_mode: 438
+
+agent:
+  bizid: 1
+  cloudid: 0
+  ip: 127.0.0.1
+  hostname: mock-host
+  bk_agent_id: "0001"
+  bk_host_id: 1001
+
+  extras:
+    bk_biz_id: 1
+    operator: mock
+    version: "1.0.0"
+
+# Kafka sink: when enabled, each decoded JSON is published as one record.
+# Key = gseindex (falls back to hostname, then timestamp) for consistent partitioning.
+kafka:
+  enabled: false
+  brokers:
+    - localhost:9092
+  topic: gse-mock-events
